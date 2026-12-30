@@ -1,0 +1,11 @@
+dorr_tid,dorr_anvandare,inloggnings_tid,inloggnings_anvandare,läkemedel_namn,antal_tabletter
+08:15,anna,08:16,anna,morfin,2
+09:30,erik,09:32,erik,oxikodon,4
+10:10,sara,10:18,sara,morfin,2
+11:05,johan,11:06,johan,fentanyl,1
+15:20,linda,none,none
+00:45,karin,00:46,karin,morfin,2
+01:28,johan,02:14,johan,oxikodon,2
+02:14,unknown,02:19,marcus,oxikodon,50
+03:10,ahmed,03:12,ahmed,fentanyl,1
+04:50,sofia,04:51,sofia,morfin,2
